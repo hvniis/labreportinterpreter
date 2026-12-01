@@ -1,0 +1,39 @@
+name: lab_report_interpreter
+description: Mobile-based medical laboratory analytics system for Malaysian patients.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0                 # talks to the FastAPI backend
+  file_picker: ^8.0.0          # choose a PDF
+  image_picker: ^1.0.7         # take / choose photos of a report
+  sqflite: ^2.3.2              # local history (no login, no cloud)
+  path: ^1.9.0
+  shared_preferences: ^2.2.2   # server address + language preference
+  pdf: ^3.10.8                 # build the "Save as PDF" file and multi-photo reports
+  printing: ^5.12.0            # share / save the PDF
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Raleway            # bundled, so bold/semi-bold weights render correctly and it works offline
+      fonts:
+        - asset: assets/fonts/Raleway-Regular.ttf
+        - asset: assets/fonts/Raleway-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Raleway-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Raleway-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Raleway-ExtraBold.ttf
+          weight: 800
